@@ -1,3 +1,33 @@
 <resources>
     <string name="app_name">AndroidKotlin</string>
+
+    <!-- Menu -->
+    <string name="menu_basics">Основы Kotlin</string>
+    <string name="menu_features">Возможности Kotlin</string>
+    <string name="menu_compose">Компоненты Compose</string>
+    <string name="menu_movies">Фильмы</string>
+    <string name="menu_favorites">Избранное</string>
+
+    <!-- Kotlin basics screen -->
+    <string name="basics_example_title">Выберите пример</string>
+    <string name="example_declarations">Объявления</string>
+    <string name="example_formatting">Форматирование</string>
+    <string name="example_basic_movie">Учебный BasicMovie</string>
+    <string name="example_basic_movie_required">BasicMovie с обязательным описанием</string>
+    <string name="example_descriptions">Описание и null</string>
+    <string name="example_list">Список: filter и map</string>
+    <string name="basics_threshold_title">Порог года</string>
+    <string name="threshold_2018">2018</string>
+    <string name="threshold_2020">2020</string>
+    <string name="basics_list_title">Список</string>
+    <string name="list_first">Первый</string>
+    <string name="list_second">Второй</string>
+
+    <!-- Kotlin features screen -->
+    <string name="features_example_title">Выберите пример</string>
+    <string name="example_extension">Расширение label()</string>
+    <string name="example_copy">Копия copy()</string>
+    <string name="example_lazy">Ленивое чтение by lazy</string>
+    <string name="example_java">Java-объект</string>
+    <string name="lazy_reset">Сбросить владельца</string>
 </resources>

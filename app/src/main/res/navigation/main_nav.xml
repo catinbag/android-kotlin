@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_nav"
+    app:startDestination="@id/menu">
+
+    <fragment
+        android:id="@+id/menu"
+        android:name="org.demo.androidkotlin.menu.MenuFragment">
+        <action
+            android:id="@+id/action_menu_to_basics"
+            app:destination="@id/kotlin_basics" />
+        <action
+            android:id="@+id/action_menu_to_features"
+            app:destination="@id/kotlin_features" />
+        <action
+            android:id="@+id/action_menu_to_compose_demo"
+            app:destination="@id/compose_demo" />
+        <action
+            android:id="@+id/action_menu_to_movie_list"
+            app:destination="@id/movie_list" />
+        <action
+            android:id="@+id/action_menu_to_favorites"
+            app:destination="@id/favorites" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/kotlin_basics"
+        android:name="org.demo.androidkotlin.examples.KotlinBasicsFragment" />
+
+    <fragment
+        android:id="@+id/kotlin_features"
+        android:name="org.demo.androidkotlin.examples.KotlinFeaturesFragment" />
+
+    <fragment
+        android:id="@+id/compose_demo"
+        android:name="org.demo.kotlin.compose.FavoriteDemoFragment">
+        <!-- Default: "Радиомаяк", id 21. -->
+        <argument
+            android:name="movieId"
+            android:defaultValue="21"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/movie_list"
+        android:name="org.demo.androidkotlin.catalog.CatalogListFragment">
+        <action
+            android:id="@+id/action_movie_list_to_movie_details"
+            app:destination="@id/movie_details" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favorites"
+        android:name="org.demo.androidkotlin.catalog.CatalogFavoritesFragment">
+        <action
+            android:id="@+id/action_favorites_to_movie_details"
+            app:destination="@id/movie_details" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/movie_details"
+        android:name="org.demo.kotlin.compose.MovieDetailsFragment">
+        <!-- Required argument: no defaultValue, like in lecture 7. -->
+        <argument
+            android:name="movieId"
+            app:argType="long" />
+    </fragment>
+</navigation>

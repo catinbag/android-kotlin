@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/basics_example_title"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/basics_example_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checkedButton="@id/example_declarations"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/example_declarations"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/example_declarations" />
+
+            <RadioButton
+                android:id="@+id/example_formatting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/example_formatting" />
+
+            <RadioButton
+                android:id="@+id/example_basic_movie"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/example_basic_movie" />
+
+            <RadioButton
+                android:id="@+id/example_basic_movie_required"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/example_basic_movie_required" />
+
+            <RadioButton
+                android:id="@+id/example_descriptions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/example_descriptions" />
+
+            <RadioButton
+                android:id="@+id/example_list"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/example_list" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/basics_threshold_title"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/threshold_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checkedButton="@id/threshold_2018"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/threshold_2018"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/threshold_2018" />
+
+            <RadioButton
+                android:id="@+id/threshold_2020"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/threshold_2020" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/basics_list_title"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/list_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checkedButton="@id/list_first"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/list_first"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/list_first" />
+
+            <RadioButton
+                android:id="@+id/list_second"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/list_second" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/basics_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="monospace"
+            android:textIsSelectable="true" />
+    </LinearLayout>
+</ScrollView>

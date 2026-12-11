@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Catalog threshold labels. -->
+    <string name="catalog_threshold_all">Все</string>
+    <string name="catalog_threshold_2018">2018+</string>
+    <string name="catalog_threshold_2020">2020+</string>
+</resources>
