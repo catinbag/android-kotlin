@@ -3,7 +3,7 @@ package org.demo.kotlin.features
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
-/** Acceptance K7: one creation per owner; a new owner creates a new object. */
+/** One creation per owner; a new owner creates a new object. */
 class LazyDemoTest {
 
     @Test

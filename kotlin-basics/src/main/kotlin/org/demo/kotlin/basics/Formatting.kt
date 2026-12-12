@@ -1,6 +1,6 @@
 package org.demo.kotlin.basics
 
-// Slide 5.2: a function with parameters, a return type and a string template.
+// A function with parameters, a return type and a string template.
 fun formatMovie(title: String, year: Int): String {
     return "$title ($year)"
 }

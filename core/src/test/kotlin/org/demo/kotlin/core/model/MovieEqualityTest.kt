@@ -6,7 +6,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** Acceptance K6: Java compares by id, the Kotlin data class compares its constructor properties. */
+/** Java compares by id; the Kotlin data class compares its constructor properties. */
 class MovieEqualityTest {
 
     @Test

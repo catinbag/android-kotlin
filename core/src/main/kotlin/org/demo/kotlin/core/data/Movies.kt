@@ -5,7 +5,7 @@ import org.demo.kotlin.core.model.Movie
 
 /**
  * Local data for the demos: 20 catalog movies (ids 1..20) and 3 teaching movies (ids 21..23).
- * The catalog movies preserve the ids and field values of lectures 6-7.
+ * The catalog movies preserve the ids and field values of the earlier catalog demos.
  */
 object Movies {
 

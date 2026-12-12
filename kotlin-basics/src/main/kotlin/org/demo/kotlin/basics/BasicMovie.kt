@@ -1,6 +1,6 @@
 package org.demo.kotlin.basics
 
-// Slide 7.1: the nullable teaching type. description may be absent and defaults to null.
+// The nullable teaching type: description may be absent and defaults to null.
 data class BasicMovie(
     val title: String,
     val year: Int,

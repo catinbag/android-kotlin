@@ -15,7 +15,7 @@ import androidx.compose.ui.unit.dp
 import org.demo.kotlin.core.data.Movies
 import org.demo.kotlin.core.model.Movie
 
-// Slide 10.4: one local favorite flag.
+// One local favorite flag.
 // rememberSaveable(movie.id) keys the flag to the movie, mutableStateOf makes it observable,
 // by delegates the read and the write.
 @Composable
@@ -33,7 +33,7 @@ fun FavoriteDemo(movie: Movie) {
 /**
  * Screen of the isolated components demo.
  * The flag here is local: it does not change the catalog favorites.
- * The switcher shows the same MovieCard with another movie (reserve 10.R).
+ * The switcher shows the same MovieCard with another movie.
  */
 @Composable
 fun FavoriteDemoScreen(initialMovieId: Long) {

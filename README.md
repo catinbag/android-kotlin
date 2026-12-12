@@ -52,7 +52,7 @@ The app installs and opens the menu. The lecture shows a prepared installation w
 ./gradlew test
 ```
 
-22 JUnit tests in `core`, `kotlin-basics` and `kotlin-features` cover equality, selection, labels, `copy()` and `lazy`. The screens have no UI tests.
+22 JUnit tests in `core`, `kotlin-basics` and `kotlin-features` cover equality, selection, labels, `copy()` and `lazy` (plus one template test in `app`). The screens have no UI tests.
 
 ## Requirements
 

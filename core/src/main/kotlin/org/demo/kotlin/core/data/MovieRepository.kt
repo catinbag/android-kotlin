@@ -2,7 +2,7 @@ package org.demo.kotlin.core.data
 
 import org.demo.kotlin.core.model.Movie
 
-/** Simple repository contract, the Kotlin counterpart of the Java interface from lectures 6-7. */
+/** Simple repository contract, the Kotlin counterpart of the Java interface of the earlier demos. */
 interface MovieRepository {
 
     /** Returns a copy. Later changes of the repository do not change it. */

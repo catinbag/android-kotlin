@@ -21,6 +21,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Debug helper: opens the Compose demo without the menu. No intent-filter, no launcher icon. -->
+        <activity
+            android:name=".ComposeDemoActivity"
+            android:exported="true"
+            android:label="Компоненты Compose" />
     </application>
 
 </manifest>

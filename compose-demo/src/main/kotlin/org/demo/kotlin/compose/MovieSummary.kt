@@ -12,7 +12,7 @@ import org.demo.kotlin.basics.displayDescription
 import org.demo.kotlin.core.model.Movie
 import org.demo.kotlin.features.label
 
-// Slide 10.2: a component reads data through parameters and calls other components in the content lambda.
+// A component reads data through parameters and calls other components in the content lambda.
 // Named arguments: text =, modifier =. The lambda after the argument list holds the card content.
 @Composable
 fun MovieSummary(movie: Movie) {

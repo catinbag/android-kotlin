@@ -38,7 +38,7 @@
         <!-- Default: "Радиомаяк", id 21. -->
         <argument
             android:name="movieId"
-            android:defaultValue="21"
+            android:defaultValue="21L"
             app:argType="long" />
     </fragment>
 
@@ -61,7 +61,7 @@
     <fragment
         android:id="@+id/movie_details"
         android:name="org.demo.kotlin.compose.MovieDetailsFragment">
-        <!-- Required argument: no defaultValue, like in lecture 7. -->
+        <!-- Required argument: no defaultValue. -->
         <argument
             android:name="movieId"
             app:argType="long" />

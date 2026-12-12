@@ -7,11 +7,11 @@ import org.demo.kotlin.core.model.Movie
 val firstList: List<Movie> = listOf(Movies.radioBeacon, Movies.nightArchive, Movies.emptyHall)
 val secondList: List<Movie> = listOf(Movies.nightArchive, Movies.emptyHall)
 
-// Slide 8.1: filter keeps the movies with a true predicate.
+// Filter keeps the movies with a true predicate.
 fun recentMovies(movies: List<Movie>, minYear: Int): List<Movie> =
     movies.filter { movie -> movie.year >= minYear }
 
-// Slide 8.2: map builds one label per movie.
+// Map builds one label per movie.
 fun movieLabels(movies: List<Movie>): List<String> =
     movies.map { movie -> formatMovie(movie.title, movie.year) }
 

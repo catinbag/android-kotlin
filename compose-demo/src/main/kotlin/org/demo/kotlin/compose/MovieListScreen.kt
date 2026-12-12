@@ -14,8 +14,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import org.demo.kotlin.core.model.Movie
 
-// Slide 10.5: LazyColumn builds rows on demand; the movie id is the stable item key.
-// Import of items: androidx.compose.foundation.lazy.items.
+// LazyColumn builds rows on demand; the movie id is the stable item key.
 @Composable
 fun MovieListScreen(
     movies: List<Movie>,

@@ -3,7 +3,7 @@ package org.demo.kotlin.basics
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
-/** Acceptance K4 and K5: the year threshold keeps the expected movies and labels in order. */
+/** The year threshold keeps the expected movies and labels in order. */
 class MovieListTest {
 
     @Test

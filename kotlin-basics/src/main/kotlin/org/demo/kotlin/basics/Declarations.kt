@@ -1,6 +1,6 @@
 package org.demo.kotlin.basics
 
-// Slide 5.1: declarations. val is read-only, var allows reassignment, the type of title is inferred.
+// Declarations: val is read-only, var allows reassignment, the type of title is inferred.
 val title = "Радиомаяк"
 val year: Int = 2024
 var minYear = 2018

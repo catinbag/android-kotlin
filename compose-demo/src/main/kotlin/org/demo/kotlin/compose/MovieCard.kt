@@ -10,7 +10,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import org.demo.kotlin.core.data.Movies
 import org.demo.kotlin.core.model.Movie
 
-// Slide 10.3: MovieCard combines MovieSummary and FavoriteButton.
+// MovieCard combines MovieSummary and FavoriteButton.
 // Data comes in through parameters, actions go out through callbacks.
 @Composable
 fun MovieCard(
@@ -29,7 +29,7 @@ fun MovieCard(
     }
 }
 
-// Reserve 10.R: the same component with another movie and another action function.
+// Reuse: the same component with another movie and another action function.
 @Preview(showBackground = true)
 @Composable
 private fun MovieCardPreview() {

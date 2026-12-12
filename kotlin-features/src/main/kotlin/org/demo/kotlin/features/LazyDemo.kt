@@ -3,7 +3,7 @@ package org.demo.kotlin.features
 import org.demo.kotlin.core.model.Genre
 import org.demo.kotlin.core.model.Movie
 
-// Slide 9.2: by lazy delegates the property read to lazy.
+// by lazy delegates the property read to lazy.
 // The initializer runs on the first read of this owner; each new owner gets a new lazy delegate.
 class LazyDemoOwner(private val onCreated: () -> Unit = {}) {
 

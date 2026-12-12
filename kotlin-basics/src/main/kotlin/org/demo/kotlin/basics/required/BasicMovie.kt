@@ -1,6 +1,6 @@
 package org.demo.kotlin.basics.required
 
-// Slide 7.1: the required-description teaching type, kept in a separate package.
+// The required-description teaching type, kept in a separate package.
 // The compiler rejects a call without description. This type is not the catalog Movie.
 data class BasicMovie(
     val title: String,

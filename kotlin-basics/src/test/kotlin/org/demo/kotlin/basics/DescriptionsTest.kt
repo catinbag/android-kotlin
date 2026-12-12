@@ -4,7 +4,7 @@ import org.demo.kotlin.core.data.Movies
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
-/** Acceptance K3: the real description and the fallback text for a null description. */
+/** The real description and the fallback text for a null description. */
 class DescriptionsTest {
 
     @Test
